@@ -15,6 +15,7 @@ A curated list that categorizes the existing Large Language Model (LLM) Serving 
 - [Llumnix:](https://arxiv.org/abs/2406.03243) Dynamic Scheduling for Large Language Model Serving| OSDI' 24
 - [Efficient LLM Scheduling by Learning to Rank](https://arxiv.org/html/2408.15792v1) | UCSD
 - [NanoFlow:](http://arxiv.org/abs/2408.12757) Towards Optimal Large Language Model Serving Throughput| UW
+- [The FastPath KV-Cost Router](https://doi.org/10.5281/zenodo.24712130): Measurement of request routing across vLLM replicas by estimated time to first token, with a gateway hold, against llm-d, the vLLM router, the SGLang router and NVIDIA Dynamo | FastPathLabs, Zenodo 2026
 ### Memory/KVCache
 - [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](https://arxiv.org/pdf/2205.14135.pdf)
 - [vLLM](https://vllm.ai/): Easy, Fast, and Cheap LLM Serving with PagedAttention | SOSP' 23
