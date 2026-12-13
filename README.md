@@ -69,6 +69,7 @@ A curated list that categorizes the existing Large Language Model (LLM) Serving 
 - [Cost-Efficient Large Language Model Serving for Multi-turn Conversations with CachedAttention](https://arxiv.org/abs/2403.19708) | NUS
 - [Autellix:](http://arxiv.org/abs/2502.13965) An Efficient Serving Engine for LLM Agents as General Programs] | UCB
 - [agent-serving-sim:](https://github.com/Naloam/agent-serving-sim) Discrete-Event Simulator for LLM Agent Serving Workloads — KV cache, eviction policies (LRU/TTL/priority/quota), preemption economics, bundled with 1.3k+ real agent-trace requests | Open Source
+- [llm-serving-bench:](https://github.com/chaizedong73-arch/llm-serving-bench) Reproducible CPU-only LLM serving benchmark (Paged KV host-RAM pool, continuous batching, 3-gate EWMA SLO 429 admission control, `0.5B` vs `1.1B` capacity scaling, and HF/ONNX Runtime/llama.cpp comparison with raw logs & CI) | Open Source
 
 ## Misc
 - [Efficiently Scaling Transformer Inference](https://arxiv.org/pdf/2211.05102.pdf) | MLSys' 23
