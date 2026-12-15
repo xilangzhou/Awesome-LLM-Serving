@@ -49,7 +49,7 @@ A curated list that categorizes the existing Large Language Model (LLM) Serving 
 - [MInference 1.0](https://proceedings.mlr.press/v202/liu23am.html): Accelerating Pre-filling for Long-Context LLMs via Dynamic Sparse Attention | Microsoft
 - [QServe:](https://github.com/mit-han-lab/qserve) W4A8KV4 Quantization and System Co-design for Efficient LLM Serving | MIT
 - [LazyLLM:](https://arxiv.org/pdf/2407.14057) DYNAMIC TOKEN PRUNING FOR EFFICIENT LONG CONTEXT LLM INFERENCE | Apple
-- [SparseEngine](https://arxiv.org/abs/2609.39068): Sparse-First Inference Engine | arXiv 2026
+- [SparseEngine: Sparse-First Inference Engine](https://arxiv.org/abs/2609.39068): Long-context LLM serving with a shared scheduler for dynamic sparse attention, KV cache eviction and quantization | arXiv 2026
 ### Speculative Decoding
 - [SpecInfer](https://www.cs.cmu.edu/~zhihaoj2/papers/specinfer.pdf): Accelerating Generative LLM Serving with Speculative Inference and Token Tree Verification | CMU
 - [Optimizing Speculative Decoding for Serving Large Language Models Using Goodput](https://arxiv.org/abs/2406.14066v1) | UCB
@@ -70,7 +70,7 @@ A curated list that categorizes the existing Large Language Model (LLM) Serving 
 - [Cost-Efficient Large Language Model Serving for Multi-turn Conversations with CachedAttention](https://arxiv.org/abs/2403.19708) | NUS
 - [Autellix:](http://arxiv.org/abs/2502.13965) An Efficient Serving Engine for LLM Agents as General Programs] | UCB
 - [agent-serving-sim:](https://github.com/Naloam/agent-serving-sim) Discrete-Event Simulator for LLM Agent Serving Workloads — KV cache, eviction policies (LRU/TTL/priority/quota), preemption economics, bundled with 1.3k+ real agent-trace requests | Open Source
-- [Can Agent Harnesses and Inference Engines Hear Each Other? The HEAR Protocol for Agentic LLM Serving](https://arxiv.org/abs/2610.06597) | HIT Shenzhen
+- [Can Agent Harnesses and Inference Engines Hear Each Other? The HEAR Protocol for Agentic LLM Serving](https://arxiv.org/abs/2610.06597): Cache-aware request scheduling using workflow dependencies, prefix cache hits and inference engine load | HIT Shenzhen
 
 ## Misc
 - [Efficiently Scaling Transformer Inference](https://arxiv.org/pdf/2211.05102.pdf) | MLSys' 23
