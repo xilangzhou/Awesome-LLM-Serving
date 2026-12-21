@@ -59,6 +59,7 @@ A curated list that categorizes the existing Large Language Model (LLM) Serving 
 - [MineDraft:](https://arxiv.org/abs/2603.18016) A Framework for Batch Parallel Speculative Decoding (overlaps draft & verify; +75% throughput, -39% latency; vLLM plugin) | NUS & MIT
 - [llmash:](https://github.com/omgitsbase/llmash) Ollama-compatible server on a llama.cpp fork that runs each speculative round (verify, accept, MTP draft steps) as one CUDA graph | Open Source
 - [Kapitsa:](https://github.com/nace-ai/kapitsa) Native C++ LLM inference engine for Apple silicon (Metal kernels and the Neural Engine) whose KFlash speculative decoding verifies a best-first tree of a draft model's candidates, with the same output as plain decoding | Open Source
+- [AX Engine SGLang](https://github.com/defai-digital/ax-engine-sglang): SGLang CUDA add-on for DFlash2 accepted-prefix state replay and tree verification, with published verification counts, throughput and token-agreement checks | Open Source
 ### Multiple LLM
 - [MuxServe:](https://arxiv.org/abs/2404.02015) Flexible Multiplexing for Efficient Multiple LLM Serving
 - [BlockLLM:](https://arxiv.org/abs/2404.18322) Multi-tenant Finer-grained Serving for Large Language Models
